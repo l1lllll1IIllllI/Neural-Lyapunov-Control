@@ -1,0 +1,16 @@
+# Local environments and caches
+.venv-dreal/
+**/__pycache__/
+*.pyc
+
+# MATLAB/Python generated artifacts
+*.asv
+*.mat
+*.fig
+*.log
+results/
+
+# CBF work is intentionally excluded from this Neural Lyapunov repository.
+create_cbf_lane_tracking_visualization.m
+*cbf*
+*CBF*
